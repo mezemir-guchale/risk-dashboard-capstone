@@ -1,0 +1,51 @@
+project:
+  name: "Enterprise Risk Dashboard"
+  version: "1.0.0"
+  author: "Mezemir Neway Guchale"
+
+data:
+  n_risk_events: 500
+  years: 3
+  start_year: 2023
+  random_state: 42
+  raw_path: "data/raw/risk_events.csv"
+  processed_path: "data/processed/risk_analysis.csv"
+
+  departments:
+    - "Finance"
+    - "Operations"
+    - "IT"
+    - "Compliance"
+    - "Trading"
+    - "HR"
+
+  risk_categories:
+    - "Operational"
+    - "Financial"
+    - "Compliance"
+    - "Market"
+    - "Credit"
+    - "Technology"
+
+analysis:
+  severity_levels: ["Low", "Medium", "High", "Critical"]
+  severity_weights:
+    Low: 1
+    Medium: 3
+    High: 7
+    Critical: 10
+
+monte_carlo:
+  n_simulations: 10000
+  confidence_levels: [0.90, 0.95, 0.99]
+  random_state: 42
+
+visualization:
+  output_dir: "reports/figures/"
+
+evaluation:
+  reports_path: "reports/"
+
+logging:
+  level: "INFO"
+  log_file: "logs/risk_dashboard.log"

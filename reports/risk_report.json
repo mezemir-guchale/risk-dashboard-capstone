@@ -1,0 +1,193 @@
+{
+  "summary": {
+    "total_events": 500,
+    "total_actual_loss": 80006366.87,
+    "total_potential_loss": 269984641.40999997,
+    "avg_risk_score": 8.512,
+    "severity_distribution": {
+      "Medium": 167,
+      "High": 154,
+      "Low": 126,
+      "Critical": 53
+    },
+    "category_distribution": {
+      "Operational": 127,
+      "Financial": 101,
+      "Compliance": 84,
+      "Credit": 76,
+      "Market": 62,
+      "Technology": 50
+    },
+    "open_risks": 16,
+    "mitigated_pct": 0.678,
+    "top_risk_category": "Credit",
+    "top_risk_department": "IT",
+    "avg_composite_score": 27.965519999999998
+  },
+  "monte_carlo": {
+    "n_simulations": 10000,
+    "statistics": {
+      "mean": 32357603.557166807,
+      "median": 27089402.513179608,
+      "std": 26084317.062511217,
+      "min": 8413932.845074175,
+      "max": 1081198510.094316,
+      "skewness": 14.490765070811603,
+      "kurtosis": 418.6962277978629,
+      "percentile_5": 15529455.886449074,
+      "percentile_25": 21306732.39128744,
+      "percentile_75": 36005714.27666991,
+      "percentile_95": 62954823.662099324,
+      "category_means": {
+        "Financial": 3340533.345070815,
+        "Technology": 1684065.6929311336,
+        "Credit": 10385963.535695868,
+        "Market": 7429490.029343603,
+        "Operational": 5141065.20929482,
+        "Compliance": 4376485.744830565
+      }
+    },
+    "var": {
+      "0.9": 49586065.117826305,
+      "0.95": 62954823.662099324,
+      "0.99": 115563098.75407368
+    },
+    "expected_shortfall": {
+      "0.9": 78905909.7459387,
+      "0.95": 102555431.12941259,
+      "0.99": 198526285.4391226
+    }
+  },
+  "category_analysis": {
+    "event_count": {
+      "Credit": 76,
+      "Market": 62,
+      "Operational": 127,
+      "Compliance": 84,
+      "Financial": 101,
+      "Technology": 50
+    },
+    "total_actual_loss": {
+      "Credit": 27259195.59,
+      "Market": 14592159.77,
+      "Operational": 14536580.74,
+      "Compliance": 10915629.63,
+      "Financial": 7728630.97,
+      "Technology": 4974170.17
+    },
+    "avg_actual_loss": {
+      "Credit": 358673.63,
+      "Market": 235357.42,
+      "Operational": 114461.27,
+      "Compliance": 129947.97,
+      "Financial": 76521.1,
+      "Technology": 99483.4
+    },
+    "total_potential_loss": {
+      "Credit": 103242646.77,
+      "Market": 46800463.56,
+      "Operational": 48003166.89,
+      "Compliance": 33912268.12,
+      "Financial": 24317600.59,
+      "Technology": 13708495.48
+    },
+    "avg_risk_score": {
+      "Credit": 9.09,
+      "Market": 9.31,
+      "Operational": 8.33,
+      "Compliance": 8.89,
+      "Financial": 7.93,
+      "Technology": 7.64
+    },
+    "avg_composite_score": {
+      "Credit": 35.37,
+      "Market": 37.76,
+      "Operational": 22.67,
+      "Compliance": 31.11,
+      "Financial": 21.97,
+      "Technology": 24.84
+    },
+    "pct_high_critical": {
+      "Credit": 0.55,
+      "Market": 0.58,
+      "Operational": 0.31,
+      "Compliance": 0.48,
+      "Financial": 0.3,
+      "Technology": 0.4
+    },
+    "pct_open": {
+      "Credit": 0.04,
+      "Market": 0.03,
+      "Operational": 0.02,
+      "Compliance": 0.05,
+      "Financial": 0.05,
+      "Technology": 0.0
+    }
+  },
+  "department_analysis": {
+    "event_count": {
+      "IT": 84,
+      "Operations": 116,
+      "Finance": 106,
+      "Trading": 74,
+      "HR": 47,
+      "Compliance": 73
+    },
+    "total_actual_loss": {
+      "IT": 21549761.98,
+      "Operations": 20344855.07,
+      "Finance": 16090474.86,
+      "Trading": 9864674.75,
+      "HR": 6340758.04,
+      "Compliance": 5815842.17
+    },
+    "avg_actual_loss": {
+      "IT": 256544.79,
+      "Operations": 175386.68,
+      "Finance": 151796.93,
+      "Trading": 133306.42,
+      "HR": 134909.75,
+      "Compliance": 79669.07
+    },
+    "total_potential_loss": {
+      "IT": 72978290.54,
+      "Operations": 75607608.81,
+      "Finance": 54162055.44,
+      "Trading": 28975556.48,
+      "HR": 19261025.85,
+      "Compliance": 19000104.29
+    },
+    "avg_risk_score": {
+      "IT": 8.71,
+      "Operations": 8.43,
+      "Finance": 8.33,
+      "Trading": 9.78,
+      "HR": 7.47,
+      "Compliance": 8.05
+    },
+    "pct_high_critical": {
+      "IT": 0.42,
+      "Operations": 0.44,
+      "Finance": 0.43,
+      "Trading": 0.36,
+      "HR": 0.45,
+      "Compliance": 0.37
+    },
+    "pct_mitigated": {
+      "IT": 0.73,
+      "Operations": 0.66,
+      "Finance": 0.59,
+      "Trading": 0.69,
+      "HR": 0.79,
+      "Compliance": 0.68
+    },
+    "avg_control_effectiveness": {
+      "IT": 3.14,
+      "Operations": 3.18,
+      "Finance": 3.23,
+      "Trading": 3.3,
+      "HR": 3.26,
+      "Compliance": 3.32
+    }
+  }
+}
